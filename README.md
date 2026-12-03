@@ -1,8 +1,10 @@
 # Spider Lily Bloom
 
+### ✨ [Live demo → aanya-11.github.io/spider-lily-bloom](https://aanya-11.github.io/spider-lily-bloom/)
+
 Generative art of two red spider lilies (higanbana) blooming on a black background, with a glowing white butterfly that flies in, circles the flowers, and lands. Sparkles, drifting embers and a soft glow make it dreamy.
 
-![preview](preview.png)
+[![preview](preview.png)](https://aanya-11.github.io/spider-lily-bloom/)
 
 ## Web version (`index.html`)
 
@@ -15,7 +17,7 @@ Pure HTML + Canvas, no libraries and no build step. Open `index.html` in a brows
 ### Host it free with GitHub Pages
 1. Push this repo to GitHub.
 2. Repo **Settings → Pages**, choose branch `main` and folder `/ (root)`, then Save.
-3. Your page goes live at `https://<your-username>.github.io/<repo-name>/`.
+3. Your page goes live at <https://aanya-11.github.io/spider-lily-bloom/>.
 
 ## Python versions (`python/`)
 
